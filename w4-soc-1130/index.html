@@ -502,7 +502,7 @@ function blk(b){if(typeof b==="string")return `<p>${b}</p>`;
   `<div class="ask" data-id="${b.id}"><div class="how">📝 ${b.how||"點一個你覺得對的答案"}</div><div class="stem">${b.q}</div>${b.o.map((o,j)=>`<button class="opt" data-ask="${b.id}" data-j="${j}">(${L[j]}) ${o}</button>`).join("")}<div class="fb"></div></div>`;
  case"reveal":return PRINT?"":`<div class="reveal" data-ref="${b.ref}" data-v="${encodeURIComponent(b.v||"")}"></div>`;
  case"fill":reg(b);return PRINT?`<div class="fill"><div class="stem">${b.q}</div><p>答：＿＿＿＿＿＿ ${b.unit||""}</p></div>`:
-  `<div class="fill" data-id="${b.id}"><div class="how">📝 ${b.how||"在框框裡打答案（只打數字就好），再按「對答案」"}</div><div class="stem">${b.q}</div><div class="row"><input inputmode="decimal" autocomplete="off" data-fill="${b.id}"> <span>${b.unit||""}</span><button class="btn" data-check="${b.id}">對答案</button></div><div class="fb"></div></div>`;
+  `<div class="fill" data-id="${b.id}"><div class="how">📝 ${b.how||(fillNum(b)?"在框框裡打答案（只打數字就好），再按「對答案」":"在框框裡打答案，再按「對答案」")}</div><div class="stem">${b.q}</div><div class="row"><input inputmode="${fillNum(b)?"decimal":"text"}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-fill="${b.id}"> <span>${b.unit||""}</span><button class="btn" data-check="${b.id}">對答案</button></div><div class="fb"></div></div>`;
  case"write":reg(b);return PRINT?`<div class="wbox"><div class="stem">${b.q}</div><div class="wprint${b.grid?" wgrid":""}">${b.grid?Array.from({length:b.grid},(_,i)=>`<span>${i+1}</span>`).join(""):""}</div>${b.ans?`<p class="wansp">${b.ans}</p>`:""}</div>`:
   `<div class="wbox" data-id="${b.id}"><div class="how">📝 ${b.how||"用手指或觸控筆直接寫在下面白板；寫在紙上的話，按「📷 拍照交」拍下來"}</div><div class="stem">${b.q}</div><canvas class="wcan" data-w="${b.id}"${b.grid?` data-grid="${b.grid}" style="height:${Math.ceil(b.grid/2)*100}px"`:""}></canvas><div class="wtools"><button class="btn alt" data-wclear="${b.id}">🧽 清除重寫</button><label class="btn alt">📷 拍照交<input type="file" accept="image/*" capture="environment" data-wphoto="${b.id}" hidden></label></div><img class="wphoto" data-wimg="${b.id}" alt="紙本照片">${b.ans?`<details class="wans"><summary class="btn alt">✅ 寫完了，對答案</summary><div>${b.ans}</div></details>`:""}</div>`;
  case"text":reg(b);return PRINT?`<div class="tbox"><div class="stem">${b.q}</div><p>＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</p></div>`:
@@ -681,7 +681,10 @@ function wRender(){const Q=qList(),w=$("wbox"),wr=Object.entries(S.ans).filter((
    else{SFX.play("bad");b.classList.add("bad");fb.className="fb bad";fb.innerHTML="❌ 再想想！提示：回去看看這題相關的那一站。"}});w.appendChild(d)})}
 // ---------- 作答區塊：點選猜、填空、手寫、打字、傳給爸爸 ----------
 const normNum=v=>String(v).trim().replace(/[０-９．]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/[，,\s]/g,"").replace(/[a-zA-Z³²μ％%]+$/,"");
-function fillOK(b,v){const x=normNum(v);if(!x)return false;return b.ans.some(a=>{const y=normNum(a);if(x===y)return true;const fx=x.includes("/")?x.split("/").reduce((p,q)=>p/q):+x,fy=+y;return isFinite(fx)&&isFinite(fy)&&Math.abs(fx-fy)<1e-9})}
+const normTxt=v=>String(v).replace(/[\uFF01-\uFF5E]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0)).replace(/\u3000/g," ").trim().toLowerCase().replace(/\s+/g," ").replace(/^[\s.,!?;:。，！？；：、「」"']+|[\s.,!?;:。，！？；：、「」"']+$/g,"");
+const isNumAns=a=>/^[-+]?[\d.]+(\/[\d.]+)?$/.test(normNum(a));
+function fillNum(b){return (b.ans||[]).length>0&&b.ans.every(isNumAns)}
+function fillOK(b,v){const t=normTxt(v);if(!t)return false;if(b.ans.some(a=>normTxt(a)===t))return true;const x=normNum(v);if(!x)return false;return b.ans.some(a=>{if(!isNumAns(a))return false;const y=normNum(a);if(x===y)return true;const fr=z=>z.includes("/")?z.split("/").reduce((p,q)=>p/q):+z,fx=fr(x),fy=fr(y);return isFinite(fx)&&isFinite(fy)&&Math.abs(fx-fy)<1e-9})}
 function askMark(box,b,j){box.querySelectorAll(".opt").forEach(x=>{x.classList.toggle("pick",+x.dataset.j===j)});const fb=box.querySelector(".fb");
  if(b.reveal){fb.className="fb ok";fb.innerHTML=`✅ 已記下你的猜測：<b>${b.o[j]}</b><br>答案在${b.reveal}揭曉，讀到那裡記得看看猜對沒！`}
  else{const ok=j===b.a;fb.className="fb "+(ok?"ok":"bad");fb.innerHTML=(ok?"✅ 答對了！":"❌ 再想想！")+(b.e?"<br>"+b.e:"")}}
