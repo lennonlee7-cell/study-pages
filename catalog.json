@@ -346,5 +346,18 @@
     "pdf": null,
     "updated": "2026-11-28",
     "weekly": "2026-11-30"
+  },
+  {
+    "id": "eng8a",
+    "title": "英文講義考卷：交通工具＋問路",
+    "icon": "🚌",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "英文",
+    "version": "翰林",
+    "range": "講義：詢問交通工具、問路及指示方向、go + Ving",
+    "exam": "照講義出的考卷",
+    "pdf": null,
+    "updated": "2026-12-02"
   }
 ]
