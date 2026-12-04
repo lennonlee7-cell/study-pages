@@ -1,0 +1,513 @@
+{
+ "id": "w8-eng-1207",
+ "kid": "大女兒",
+ "grade": "國二",
+ "subject": "英文",
+ "version": "翰林",
+ "range": "Unit 5 How Do We Go to the Hotel?（Dialogue 2、Grammar Focus）",
+ "exam": "12/7 週",
+ "art": "pencil",
+ "title": "迷路也不怕的出發指南",
+ "icon": "🚌",
+ "guide": {
+  "ava": "🧭",
+  "name": "小路學姊"
+ },
+ "home": {
+  "intro": "嗨，我是小路學姊！這週要學怎麼用英文說「怎麼去」跟「怎麼走」，學完出門旅行問路都不怕。",
+  "cards": [
+   {
+    "h": "🎯 這週學什麼",
+    "body": [
+     {
+      "t": "list",
+      "v": [
+       "問交通方式：<b>How do / does + 人 + go to + 地點？</b>",
+       "回答交通方式：<b>take / ride / drive / fly</b>，或用 <b>by + 交通工具</b>、<b>on foot</b>",
+       "問路 <b>How do we get to ...?</b> 和地點介系詞（next to、across from、between ...）"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "⏱️ 怎麼用這份（約 15 分鐘）",
+    "body": [
+     {
+      "t": "list",
+      "v": [
+       "先逛兩站（各約 4 分鐘）：每站有一個小練習，點一點或填一填就好",
+       "翻一翻記憶卡，把片語唸出聲",
+       "最後闖 12 題：前面很簡單，後面是段考等級，錯了看解析就好"
+      ]
+     },
+     {
+      "t": "guide",
+      "v": "全部都在平板上完成，不用抄、不用印，放輕鬆～"
+     }
+    ]
+   }
+  ]
+ },
+ "stations": [
+  {
+   "id": "s1",
+   "nav": "🚌 怎麼去",
+   "intro": "先從最生活的問題開始：你今天怎麼到學校的？",
+   "cards": [
+    {
+     "h": "🚲 每天都在用的句子",
+     "body": [
+      {
+       "t": "img",
+       "v": "img/s1.webp",
+       "alt": "🚌 怎麼去"
+      },
+      "同學問你「你都怎麼上學？」你可能會說搭公車、騎腳踏車、走路……英文裡，不同的交通工具要搭配不同的動詞：",
+      {
+       "t": "tiles",
+       "v": [
+        {
+         "em": "🚌",
+         "h": "take",
+         "p": "搭乘（別人開的大眾運輸）：take a bus、take a train、take the MRT、take a taxi"
+        },
+        {
+         "em": "🚲",
+         "h": "ride",
+         "p": "騎（跨坐上去的）：ride a bike、ride a scooter"
+        },
+        {
+         "em": "🚗",
+         "h": "drive",
+         "p": "開車（自己握方向盤）：drive a car"
+        },
+        {
+         "em": "✈️",
+         "h": "fly",
+         "p": "搭飛機去：fly to Japan"
+        },
+        {
+         "em": "🚶",
+         "h": "walk",
+         "p": "走路去：walk to school"
+        }
+       ]
+      },
+      {
+       "t": "guide",
+       "v": "記法：自己「跨上去騎」用 ride，自己「開」用 drive，「被載」用 take。"
+      }
+     ]
+    },
+    {
+     "h": "📐 正式句型長這樣",
+     "body": [
+      {
+       "t": "table",
+       "head": [
+        "",
+        "問句",
+        "答句"
+       ],
+       "rows": [
+        [
+         "I / you / we / they",
+         "How <b>do</b> you <b>go</b> to school?",
+         "I <b>take</b> a bus to school."
+        ],
+        [
+         "he / she / 單數人名",
+         "How <b>does</b> she <b>go</b> to school?",
+         "She <b>takes</b> a bus to school."
+        ]
+       ]
+      },
+      {
+       "t": "trap",
+       "v": "does 已經幫忙表示第三人稱單數了，所以問句裡的 go 用原形，不加 es。但是答句沒有 does，動詞就要自己加 s：takes、rides、drives、flies、walks。"
+      },
+      "同一個意思有兩種說法，考試很愛考互換：",
+      {
+       "t": "vs",
+       "v": [
+        {
+         "h": "動詞說法",
+         "p": "She <b>takes a bus</b> to school.<br>He <b>rides a bike</b> to the park.<br>Amy <b>walks</b> to school."
+        },
+        {
+         "h": "by 說法",
+         "p": "She goes to school <b>by bus</b>.<br>He goes to the park <b>by bike</b>.<br>Amy goes to school <b>on foot</b>."
+        }
+       ]
+      },
+      {
+       "t": "chant",
+       "v": "by 後面光溜溜，走路偏偏 on foot",
+       "sub": "by bus、by bike、by car、by train、by plane：by 後面不加 a / the，也不加 s。走路是 on foot。"
+      }
+     ]
+    },
+    {
+     "h": "✏️ 換你試試",
+     "body": [
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：在空格裡打一個英文字（全部小寫），按確認就會自動對答案。"
+      },
+      {
+       "t": "fill",
+       "id": "f1",
+       "q": "My mom ______ the MRT to work every day.（我媽媽每天搭捷運上班。）",
+       "ans": [
+        "takes"
+       ],
+       "hint": "搭捷運用哪個動詞？主詞 My mom 是第三人稱單數喔。",
+       "e": "搭乘大眾運輸用 take；主詞 My mom 是第三人稱單數，所以是 takes。"
+      }
+     ]
+    },
+    {
+     "h": "📝 考試會這樣問",
+     "body": [
+      {
+       "t": "list",
+       "v": [
+        "例 1：「下列哪一個句子是<b>錯誤</b>的？」選項裡會藏 by a bus、How does he goes 這類一眼看不出來的錯。",
+        "例 2：「選出與 She takes a bus to school. 意思<b>相同</b>的句子。」答案是 She goes to school by bus."
+       ]
+      },
+      {
+       "t": "trap",
+       "v": "題目問「何者錯誤」時，對的句子有三個，只有一個是錯的，不要看到第一個對的就選。另外，句子裡出現 he / she 不一定就要加 s：前面有 does 時，動詞用原形。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "nav": "🗺️ 問路找地點",
+   "intro": "知道怎麼去，還要知道在哪裡。這站學問路和報位置。",
+   "cards": [
+    {
+     "h": "🙋 路上被問路怎麼辦",
+     "body": [
+      {
+       "t": "img",
+       "v": "img/s2.webp",
+       "alt": "🗺️ 問路找地點"
+      },
+      "想像你在路上，一位外國旅客走過來問你路。對話大概會長這樣：",
+      {
+       "t": "list",
+       "v": [
+        "旅客：Excuse me. <b>How do we get to</b> the hotel?（不好意思，我們要怎麼到飯店？）",
+        "你：<b>Go straight</b> and <b>turn right</b>. It's <b>on your left</b>.（直走然後右轉，它就在你的左手邊。）"
+       ]
+      },
+      {
+       "t": "tiles",
+       "v": [
+        {
+         "em": "⬆️",
+         "h": "go straight",
+         "p": "直走"
+        },
+        {
+         "em": "⬅️",
+         "h": "turn left",
+         "p": "左轉"
+        },
+        {
+         "em": "➡️",
+         "h": "turn right",
+         "p": "右轉"
+        },
+        {
+         "em": "👈",
+         "h": "on your left / right",
+         "p": "在你的左手邊／右手邊"
+        }
+       ]
+      },
+      {
+       "t": "guide",
+       "v": "get to 是「到達」的意思。開口問路前先說 Excuse me. 比較有禮貌。"
+      }
+     ]
+    },
+    {
+     "h": "📍 地點介系詞：它在哪裡？",
+     "body": [
+      "報位置的時候，要拿另一個地點當「參考點」。先看這張小地圖：",
+      {
+       "t": "svg",
+       "v": "<svg viewBox='0 0 470 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='470' height='260' fill='#FFFCF6'/><rect x='40' y='30' width='110' height='70' fill='#A8D3E6' stroke='#3E3A39' stroke-width='3'/><text x='95' y='71' font-size='17' text-anchor='middle' fill='#3E3A39'>bank</text><rect x='180' y='30' width='110' height='70' fill='#F2A497' stroke='#3E3A39' stroke-width='3'/><text x='235' y='71' font-size='17' text-anchor='middle' fill='#3E3A39'>hotel</text><rect x='320' y='30' width='110' height='70' fill='#F6D27A' stroke='#3E3A39' stroke-width='3'/><text x='375' y='71' font-size='17' text-anchor='middle' fill='#3E3A39'>bookstore</text><line x1='0' y1='112' x2='470' y2='112' stroke='#3E3A39' stroke-width='3'/><line x1='0' y1='150' x2='470' y2='150' stroke='#3E3A39' stroke-width='3'/><text x='235' y='137' font-size='16' text-anchor='middle' fill='#3E3A39'>Park Road</text><rect x='180' y='162' width='110' height='70' fill='#B9DAA5' stroke='#3E3A39' stroke-width='3'/><text x='235' y='203' font-size='17' text-anchor='middle' fill='#3E3A39'>park</text></svg>"
+      },
+      {
+       "t": "list",
+       "v": [
+        "The bank is <b>next to</b> the hotel.（銀行在飯店<b>隔壁</b>）",
+        "The hotel is <b>between</b> the bank <b>and</b> the bookstore.（飯店在銀行和書店<b>中間</b>）",
+        "The park is <b>across from</b> the hotel.（公園在飯店<b>對面</b>，隔著一條馬路）",
+        "The hotel is <b>on</b> Park Road.（飯店在 Park Road <b>上</b>，路名前面用 on）"
+       ]
+      },
+      {
+       "t": "trap",
+       "v": "between 一定要有兩個參考點，用 and 連起來：between A and B。next to 是同一側緊鄰，across from 是隔著馬路面對面，兩個不要搞混。"
+      }
+     ]
+    },
+    {
+     "h": "📝 考試會這樣問",
+     "body": [
+      {
+       "t": "list",
+       "v": [
+        "例 1：給一段位置敘述或對話，問「下列敘述何者<b>正確</b>？」你要在腦中畫出地圖，再一個一個比對選項。",
+        "例 2：對話填空。看到回答是 Go straight and turn left.，上一句<b>必定</b>是在問路，要選 How do I get to ...?"
+       ]
+      },
+      {
+       "t": "trap",
+       "v": "兩個地點靠得近，不一定就是 next to。只要中間隔了馬路，就要用 across from。遇到位置題，在腦中把地圖排出來最保險。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "s": "新同學問你：「How do you go to school?」她想知道的是什麼？",
+   "o": [
+    "你幾點去學校",
+    "你怎麼去學校",
+    "你的學校在哪裡",
+    "你為什麼去學校"
+   ],
+   "a": 1,
+   "e": "How 問「方式」，How do you go to school? 是問你用什麼交通方式上學。問時間用 What time，問地點用 Where，問原因用 Why。",
+   "tag": "看懂"
+  },
+  {
+   "s": "爸爸每天自己開車去上班。哪一句說得對？",
+   "o": [
+    "Dad rides a bike to work.",
+    "Dad flies to work.",
+    "Dad drive to work.",
+    "Dad drives to work."
+   ],
+   "a": 3,
+   "e": "開車用 drive，主詞 Dad 是第三人稱單數，所以是 drives。A 是騎腳踏車，意思不對；B 是搭飛機；C 的動詞忘了加 s。",
+   "tag": "看懂"
+  },
+  {
+   "s": "你向路人問路，他說：「Turn left.」你應該怎麼走？",
+   "o": [
+    "左轉",
+    "右轉",
+    "直走",
+    "往回走"
+   ],
+   "a": 0,
+   "e": "turn left 是左轉。右轉是 turn right，直走是 go straight。left 和 right 最容易記反，可以記 left 和「左」都是比較短的那個。",
+   "tag": "看懂"
+  },
+  {
+   "s": "便利商店就在學校「隔壁」。空格要填什麼？<br>The convenience store is ______ the school.",
+   "o": [
+    "across from",
+    "between",
+    "next to",
+    "by bus"
+   ],
+   "a": 2,
+   "e": "「在隔壁」是 next to。across from 是「在對面」；between 要有兩個地點（between A and B）；by bus 是交通方式，和位置無關。",
+   "tag": "看懂"
+  },
+  {
+   "s": "______ your sister go to the library?<br>— She takes the MRT.",
+   "o": [
+    "How do",
+    "What does",
+    "How is",
+    "How does"
+   ],
+   "a": 3,
+   "e": "答句是交通方式，要用 How 問；主詞 your sister 是第三人稱單數，助動詞用 does。A 的 do 是給 I / you / we / they 用的；B 的 What 問的是「什麼」；C 的 is 是 be 動詞，後面不能再接原形動詞 go。",
+   "tag": "課本"
+  },
+  {
+   "s": "Mr. Lin goes to the office ______.",
+   "o": [
+    "by bus",
+    "by a bus",
+    "on bus",
+    "takes a bus"
+   ],
+   "a": 0,
+   "e": "by + 交通工具，中間不加 a / the，所以是 by bus。B 多了 a；C 的介系詞用錯；D 句子裡已經有動詞 goes，不能再塞一個動詞 takes。",
+   "tag": "課本"
+  },
+  {
+   "s": "選出意思相同的說法：<br>Amy walks to school. ＝ Amy goes to school ______.",
+   "o": [
+    "on walk",
+    "on feet",
+    "on foot",
+    "by walk"
+   ],
+   "a": 2,
+   "e": "「走路、步行」的固定說法是 on foot，foot 用單數。B 寫成複數 feet 是常見錯誤；A 和 D 都沒有這種說法，by 後面接的是交通工具。",
+   "tag": "課本"
+  },
+  {
+   "s": "How do they go to Tainan?<br>— They ______ a train there.",
+   "o": [
+    "takes",
+    "take",
+    "taking",
+    "to take"
+   ],
+   "a": 1,
+   "e": "主詞 They 是複數，現在簡單式動詞用原形 take。A 的 takes 是給 he / she 用的；C 的 taking 前面少了 be 動詞；D 的 to take 不能直接當句子的動詞。",
+   "tag": "課本"
+  },
+  {
+   "s": "A: Excuse me. ______<br>B: Go straight and turn right. It's on your left.",
+   "o": [
+    "How do I get to the post office?",
+    "What time does the post office open?",
+    "Do you like the post office?",
+    "Who works at the post office?"
+   ],
+   "a": 0,
+   "e": "B 回答的是路線（直走、右轉、在左手邊），所以 A 一定是在問路：How do I get to ...? B 選項問時間，要回答幾點；C 選項要回答 Yes / No；D 選項問「誰」，要回答人。",
+   "tag": "課本"
+  },
+  {
+   "s": "閱讀後回答：",
+   "src": "There are three buildings in a row on Green Street: a bank, a hotel, and a bookstore. The hotel is between the bank and the bookstore. The park is across from the hotel.",
+   "s2": "根據短文，下列哪一句是正確的？",
+   "o": [
+    "The bank is between the hotel and the bookstore.",
+    "The park is next to the hotel.",
+    "The hotel is next to the bookstore.",
+    "The bookstore is across from the bank."
+   ],
+   "a": 2,
+   "e": "飯店在銀行和書店中間，所以飯店和書店緊鄰，C 正確。A 把「誰在中間」弄反了，在中間的是飯店；B 公園在飯店「對面」，不是隔壁；D 書店和銀行在同一排，不是面對面。",
+   "tag": "段考挑戰"
+  },
+  {
+   "s": "下列哪一個句子的文法是「錯誤」的？",
+   "o": [
+    "How does your father go to work?",
+    "My uncle rides a scooter to work.",
+    "We go to the museum by taxi.",
+    "She goes to school by a bike."
+   ],
+   "a": 3,
+   "e": "by + 交通工具，中間不加 a，D 應該改成 by bike，或改成 She rides a bike to school。A 的 does 後面接原形 go，正確；B 的主詞 My uncle 是單數，rides 正確；C 的 by taxi 正確。題目問的是「錯誤」，別選到對的句子喔。",
+   "tag": "段考挑戰"
+  },
+  {
+   "s": "閱讀後回答：",
+   "src": "Kevin lives far from his school, so he takes a bus to school every day. His sister, Lily, studies at a school near their home. She doesn't take a bus. She walks there.",
+   "s2": "Which is true?（下列何者正確？）",
+   "o": [
+    "Kevin goes to school on foot.",
+    "Lily goes to school on foot.",
+    "Lily goes to school by bus.",
+    "Kevin rides a bike to school."
+   ],
+   "a": 1,
+   "e": "短文說 Lily walks there，walk 就等於 go ... on foot，所以 B 正確。A 把兩個人弄反了，Kevin 是搭公車；C 短文明白說 She doesn't take a bus；D 短文沒有提到腳踏車。",
+   "tag": "段考挑戰"
+  }
+ ],
+ "flash": [
+  [
+   "take a bus",
+   "搭公車",
+   "en-US"
+  ],
+  [
+   "ride a bike",
+   "騎腳踏車",
+   "en-US"
+  ],
+  [
+   "drive a car",
+   "開車",
+   "en-US"
+  ],
+  [
+   "on foot",
+   "走路、步行",
+   "en-US"
+  ],
+  [
+   "next to",
+   "在……隔壁",
+   "en-US"
+  ],
+  [
+   "across from",
+   "在……對面",
+   "en-US"
+  ],
+  [
+   "between A and B",
+   "在 A 和 B 中間",
+   "en-US"
+  ],
+  [
+   "go straight",
+   "直走",
+   "en-US"
+  ],
+  [
+   "turn left",
+   "左轉",
+   "en-US"
+  ],
+  [
+   "by + 交通工具，中間要加 a / the 嗎？",
+   "不加！by bus、by bike、by car；走路是 on foot"
+  ]
+ ],
+ "story": {
+  "title": "迷路城大冒險",
+  "ava": "🏙️",
+  "intro": [
+   "你和小路學姊來到一座陌生的城市，飯店就在城市的另一頭。可是地圖被三個搗蛋鬼搶走了！",
+   "只要答對他們出的題目，就能把地圖碎片一片一片拿回來。出發吧！"
+  ],
+  "end": "三片地圖拼起來，飯店就在眼前。你用英文向櫃檯說明自己是怎麼來的，小路學姊在旁邊偷偷比讚。任務完成！",
+  "cont": "還有搗蛋鬼帶著地圖碎片逃走了……回去看一下解析，下次再把他追回來！",
+  "acts": {
+   "看懂": {
+    "name": "路標小妖",
+    "ava": "🚏",
+    "intro": "路標小妖把路牌全部轉錯方向，還笑你看不懂最簡單的英文指示。",
+    "win": "路標小妖乖乖把路牌轉回來，第一片地圖到手！"
+   },
+   "課本": {
+    "name": "車站怪客",
+    "ava": "🚉",
+    "intro": "車站怪客守在月台前：「動詞、by、does 都搞清楚才准上車！」",
+    "win": "車站怪客讓出月台，第二片地圖到手，列車出發！"
+   },
+   "段考挑戰": {
+    "name": "迷宮魔王",
+    "ava": "🌀",
+    "intro": "迷宮魔王把整座城變成迷宮，要讀懂短文、排出位置才找得到出口。",
+    "win": "迷宮消失了，最後一片地圖回到你手上！"
+   }
+  }
+ },
+ "quizHow": "一共 12 題，每題點一個答案。前 4 題是暖身，中間 5 題是課本程度，最後 3 題是段考等級，會越來越難。答錯沒關係，看完解析就賺到了！"
+}

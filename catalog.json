@@ -219,7 +219,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-28",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w8-eng-1130",
@@ -233,7 +234,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-28",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w8-math-1130",
@@ -247,7 +249,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-27",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w8-hist-1130",
@@ -261,7 +264,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-28",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w8-geo-1130",
@@ -275,7 +279,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-28",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w8-civ-1130",
@@ -289,7 +294,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-27",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w4-chi-1130",
@@ -303,7 +309,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-28",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w4-math-1130",
@@ -317,7 +324,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-27",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w4-sci-1130",
@@ -331,7 +339,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-28",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "w4-soc-1130",
@@ -345,7 +354,8 @@
     "exam": "11/30 週",
     "pdf": null,
     "updated": "2026-11-28",
-    "weekly": "2026-11-30"
+    "weekly": "2026-11-30",
+    "archived": true
   },
   {
     "id": "eng8a",
@@ -359,5 +369,159 @@
     "exam": "照講義出的考卷",
     "pdf": null,
     "updated": "2026-12-02"
+  },
+  {
+    "id": "w8-chi-1207",
+    "title": "蓮花的君子人設大解密",
+    "icon": "🪷",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "國文",
+    "version": "康軒",
+    "range": "第七課 愛蓮說（續）、補充：植物判讀",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w8-eng-1207",
+    "title": "迷路也不怕的出發指南",
+    "icon": "🚌",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "英文",
+    "version": "翰林",
+    "range": "Unit 5 How Do We Go to the Hotel?（Dialogue 2、Grammar Focus）",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w8-math-1207",
+    "title": "拆成兩包，答案現身",
+    "icon": "✂️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "數學",
+    "version": "翰林",
+    "range": "4-1 因式分解法解一元二次方程式（十字交乘法）、4-2 配方法與公式解（開始：平方根概念解 (ax+b)²=c）",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w8-sci-1207",
+    "title": "冷熱誰說了算？",
+    "icon": "🌡️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "理化",
+    "version": "南一",
+    "range": "5-1 溫度與溫度計",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w8-hist-1207",
+    "title": "砲聲之後，誰醒得快？",
+    "icon": "⚓",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "歷史",
+    "version": "翰林",
+    "range": "5-1 西力對東亞世界的衝擊（英法聯軍）、5-2 中日對西力衝擊的回應（自強運動）",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w8-geo-1207",
+    "title": "雪到底下在哪一邊？",
+    "icon": "❄️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "地理",
+    "version": "翰林",
+    "range": "5-1 自然環境（東北亞氣候）",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w8-civ-1207",
+    "title": "誰管垃圾車？誰管國防？",
+    "icon": "🏙️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "公民",
+    "version": "翰林",
+    "range": "5-2 地方政府的職權",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w4-chi-1207",
+    "title": "海龜阿浪的語詞偵探課",
+    "icon": "🐢",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "國語",
+    "version": "翰林",
+    "range": "第十一課 美食島",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w4-math-1207",
+    "title": "算式紅綠燈大冒險",
+    "icon": "🚦",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "數學",
+    "version": "南一",
+    "range": "第8單元 整數四則：8-2 有括號的先算、8-3 四則計算―先乘除後加減",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w4-sci-1207",
+    "title": "巧克力為什麼變軟了",
+    "icon": "🍫",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "自然",
+    "version": "翰林",
+    "range": "第三單元 物質變變變：2 溫度對物質的影響",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
+  },
+  {
+    "id": "w4-soc-1207",
+    "title": "老街時光散步趣",
+    "icon": "🏮",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "社會",
+    "version": "康軒",
+    "range": "第三單元：第2課 老街與生活（活動一～三）",
+    "exam": "12/7 週",
+    "pdf": null,
+    "updated": "2026-12-04",
+    "weekly": "2026-12-07"
   }
 ]
