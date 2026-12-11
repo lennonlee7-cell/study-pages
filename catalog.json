@@ -382,7 +382,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w8-eng-1207",
@@ -396,7 +397,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w8-math-1207",
@@ -410,7 +412,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w8-sci-1207",
@@ -424,7 +427,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w8-hist-1207",
@@ -438,7 +442,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w8-geo-1207",
@@ -452,7 +457,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w8-civ-1207",
@@ -466,7 +472,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w4-chi-1207",
@@ -480,7 +487,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w4-math-1207",
@@ -494,7 +502,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w4-sci-1207",
@@ -508,7 +517,8 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
   },
   {
     "id": "w4-soc-1207",
@@ -522,6 +532,161 @@
     "exam": "12/7 週",
     "pdf": null,
     "updated": "2026-12-04",
-    "weekly": "2026-12-07"
+    "weekly": "2026-12-07",
+    "archived": true
+  },
+  {
+    "id": "w8-chi-1214",
+    "title": "耳朵和眼睛的賞鳥課",
+    "icon": "🐦",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "國文",
+    "version": "康軒",
+    "range": "第八課 鳥",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w8-eng-1214",
+    "title": "出發！怎麼去飯店？",
+    "icon": "🚌",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "英文",
+    "version": "翰林",
+    "range": "Unit 5 How Do We Go to the Hotel?（Reading、讀寫習作、單元總評量）",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w8-math-1214",
+    "title": "補一塊，變正方形！",
+    "icon": "🧩",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "數學",
+    "version": "翰林",
+    "range": "4-2 配方法與公式解（配方法）",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w8-sci-1214",
+    "title": "誰把熱量吃掉了？",
+    "icon": "🔥",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "理化",
+    "version": "南一",
+    "range": "5-2 熱量與比熱",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w8-hist-1214",
+    "title": "一場改變東亞的海上對決",
+    "icon": "⚓",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "歷史",
+    "version": "翰林",
+    "range": "5-3 甲午戰爭後的變局（甲午戰爭）",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w8-geo-1214",
+    "title": "日本的田為什麼小小的",
+    "icon": "🌾",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "地理",
+    "version": "翰林",
+    "range": "5-2 傳統產業與文化特色（日本農業）",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w8-civ-1214",
+    "title": "政治離你有多近？",
+    "icon": "🗳️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "公民",
+    "version": "翰林",
+    "range": "第6章 政治參與 6-1 為什麼要政治參與？",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w4-chi-1214",
+    "title": "聽，大海在開音樂會",
+    "icon": "🌊",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "國語",
+    "version": "翰林",
+    "range": "第十二課 寧靜的音樂會",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w4-math-1214",
+    "title": "百格板上的小數探險",
+    "icon": "🔢",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "數學",
+    "version": "南一",
+    "range": "第9單元 小數：9-1 認識二位小數、9-2 小數的大小比較",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w4-sci-1214",
+    "title": "紫色高麗菜的變色魔法",
+    "icon": "🥬",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "自然",
+    "version": "翰林",
+    "range": "第三單元 物質變變變：3 酸與鹼對物質的影響",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
+  },
+  {
+    "id": "w4-soc-1214",
+    "title": "跟著太陽和時鐘過一天",
+    "icon": "⏰",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "社會",
+    "version": "康軒",
+    "range": "第四單元 家鄉的作息、節慶與節日：第1課 生活的作息（活動一～三）",
+    "exam": "12/14 週",
+    "pdf": null,
+    "updated": "2026-12-11",
+    "weekly": "2026-12-14"
   }
 ]
