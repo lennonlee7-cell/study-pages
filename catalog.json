@@ -547,7 +547,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w8-eng-1214",
@@ -561,7 +562,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w8-math-1214",
@@ -575,7 +577,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w8-sci-1214",
@@ -589,7 +592,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w8-hist-1214",
@@ -603,7 +607,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w8-geo-1214",
@@ -617,7 +622,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w8-civ-1214",
@@ -631,7 +637,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w4-chi-1214",
@@ -645,7 +652,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w4-math-1214",
@@ -659,7 +667,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w4-sci-1214",
@@ -673,7 +682,8 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
   },
   {
     "id": "w4-soc-1214",
@@ -687,6 +697,161 @@
     "exam": "12/14 週",
     "pdf": null,
     "updated": "2026-12-11",
-    "weekly": "2026-12-14"
+    "weekly": "2026-12-14",
+    "archived": true
+  },
+  {
+    "id": "w8-chi-1221",
+    "title": "沒寫幾點，也排得出順序",
+    "icon": "📚",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "國文",
+    "version": "康軒",
+    "range": "第八課 鳥（續）、第九課 我在圖書館的一天（開始）",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w8-eng-1221",
+    "title": "兩雙手套怎麼說？",
+    "icon": "🧤",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "英文",
+    "version": "翰林",
+    "range": "Unit 6 I'll Take Two Pairs of Gloves（Warm-up、Theme Words、Dialogue）",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w8-math-1221",
+    "title": "一眼看出有幾個解",
+    "icon": "🔍",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "數學",
+    "version": "翰林",
+    "range": "4-2 配方法與公式解（公式解、判別式）、4-3 應用問題（開始）",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w8-sci-1221",
+    "title": "熱怎麼跑來跑去？",
+    "icon": "♨️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "理化",
+    "version": "南一",
+    "range": "5-3 熱的傳播、5-4 熱對物質的影響",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w8-hist-1221",
+    "title": "有內閣就算立憲嗎？",
+    "icon": "🏯",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "歷史",
+    "version": "翰林",
+    "range": "5-3 甲午戰爭後的變局（義和團與八國聯軍、政治體制改革）",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w8-geo-1221",
+    "title": "稻田都跑到西邊去了",
+    "icon": "🌾",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "地理",
+    "version": "翰林",
+    "range": "5-2 傳統產業與文化特色（南北韓農業）",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w8-civ-1221",
+    "title": "為什麼每一票都重要？",
+    "icon": "🗳️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "公民",
+    "version": "翰林",
+    "range": "6-2 為什麼投票是重要的參與形式？",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w4-chi-1221",
+    "title": "幫文章蓋一個屋頂",
+    "icon": "🏠",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "國語",
+    "version": "翰林",
+    "range": "統整活動四",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w4-math-1221",
+    "title": "緞帶剪一剪的小數加減",
+    "icon": "🎀",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "數學",
+    "version": "南一",
+    "range": "第9單元 小數：9-3 小數的加減法、9-4 認識小數的數線",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w4-sci-1221",
+    "title": "土電話的悄悄話",
+    "icon": "📞",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "自然",
+    "version": "翰林",
+    "range": "第四單元 聲光世界真有趣：1 聲音的產生與傳播",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
+  },
+  {
+    "id": "w4-soc-1221",
+    "title": "祭典裡藏著生活的祕密",
+    "icon": "🏮",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "社會",
+    "version": "康軒",
+    "range": "第四單元：第2課 傳統的節慶（活動一～二）",
+    "exam": "12/21 週",
+    "pdf": null,
+    "updated": "2026-12-21",
+    "weekly": "2026-12-21"
   }
 ]

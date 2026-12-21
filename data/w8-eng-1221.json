@@ -1,0 +1,615 @@
+{
+ "id": "w8-eng-1221",
+ "kid": "大女兒",
+ "grade": "國二",
+ "subject": "英文",
+ "version": "翰林",
+ "range": "Unit 6 I'll Take Two Pairs of Gloves（Warm-up、Theme Words、Dialogue）",
+ "exam": "12/21 週",
+ "art": "pencil",
+ "title": "兩雙手套怎麼說？",
+ "icon": "🧤",
+ "guide": {
+  "ava": "🛍️",
+  "name": "Momo 學姊"
+ },
+ "home": {
+  "intro": "嗨，又是我 Momo 學姊！Unit 6 要去逛街了：手套、襪子、褲子這些「成雙成對」的東西英文怎麼算，還有「明天、下週」要買的東西怎麼說。",
+  "cards": [
+   {
+    "h": "🎬 本週 3D 動畫課（先看這支）",
+    "body": [
+     {
+      "t": "video",
+      "v": "w8-eng-1221.mp4",
+      "poster": "w8-eng-1221.jpg",
+      "cap": "看到倒數時先停下來自己想，再看答案。"
+     }
+    ]
+   },
+   {
+    "h": "🎯 這週學什麼",
+    "body": [
+     {
+      "t": "list",
+      "v": [
+       "衣著配件單字：<b>gloves、socks、shoes、pants、jeans、glasses</b>，還有 <b>hat、cap、scarf、jacket</b>",
+       "成組一起用的東西用 <b>a pair of</b> 來算：a pair of gloves、<b>two pairs of</b> socks",
+       "買東西時說 <b>I'll take …</b>（I'll = I will），搭配 <b>tomorrow、this weekend、next week</b> 這些未來時間"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "⏱️ 怎麼用這份（約 15 分鐘）",
+    "body": [
+     {
+      "t": "list",
+      "v": [
+       "先看 3D 動畫課（約 2 分鐘）：把手套、襪子、褲子擺到櫃台上，看「一對」到底怎麼算",
+       "再逛兩站（各約 4 分鐘），每站都有一題小練習，當場對答案",
+       "翻一翻記憶卡，最後闖關 12 題，從暖身到段考等級"
+      ]
+     },
+     {
+      "t": "guide",
+      "v": "每站都會先請你猜一下。猜錯沒關係，看完證據再想一次，比死背記得牢。"
+     }
+    ]
+   }
+  ]
+ },
+ "stations": [
+  {
+   "id": "s1",
+   "nav": "🧤 一雙一對",
+   "intro": "先搞懂「一對」怎麼算，這是 Unit 6 最常考的地方。",
+   "cards": [
+    {
+     "h": "🤔 先猜：四隻手套是幾對？",
+     "body": [
+      "你拿著購物清單去買手套，清單寫「手套 2 雙」。店員在櫃台上擺了 4 隻手套：兩隻紅的、兩隻藍的。",
+      "先停 10 秒想一想：<b>清單上要買的是 2 雙，櫃台上擺的是 4 隻</b>。英文句子裡的數字，要跟著「雙」寫，還是跟著「隻」寫？pair 和 glove 要不要加 s？想好再點。",
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：先憑直覺點一個，馬上會告訴你對不對，下一張卡再看為什麼。"
+      },
+      {
+       "t": "ask",
+       "id": "g1",
+       "q": "想說「我要買兩雙手套」，哪一句對？",
+       "o": [
+        "I'll take four pairs of gloves.",
+        "I'll take two pairs of gloves.",
+        "I'll take two pair of glove."
+       ],
+       "a": 1,
+       "e": "4 隻手套兩隻兩隻配好，是 2 對：two pairs of gloves。four pairs 會變成 8 隻；two pair of glove 少了兩個 s。下一張卡一步一步推給你看。"
+      }
+     ]
+    },
+    {
+     "h": "🔍 一步一步推：pair 怎麼數",
+     "body": [
+      {
+       "t": "svg",
+       "v": "<svg viewBox='0 0 470 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='470' height='260' fill='#FFFCF6'/><ellipse cx='120' cy='134' rx='82' ry='62' fill='none' stroke='#3E3A39' stroke-width='3' stroke-dasharray='8 6'/><ellipse cx='350' cy='134' rx='82' ry='62' fill='none' stroke='#3E3A39' stroke-width='3' stroke-dasharray='8 6'/><rect x='58' y='95' width='44' height='68' rx='20' fill='#F2A497' stroke='#3E3A39' stroke-width='3'/><ellipse cx='106' cy='132' rx='10' ry='16' fill='#F2A497' stroke='#3E3A39' stroke-width='3'/><rect x='56' y='158' width='48' height='16' rx='4' fill='#FFFCF6' stroke='#3E3A39' stroke-width='3'/><rect x='138' y='95' width='44' height='68' rx='20' fill='#F2A497' stroke='#3E3A39' stroke-width='3'/><ellipse cx='134' cy='132' rx='10' ry='16' fill='#F2A497' stroke='#3E3A39' stroke-width='3'/><rect x='136' y='158' width='48' height='16' rx='4' fill='#FFFCF6' stroke='#3E3A39' stroke-width='3'/><rect x='288' y='95' width='44' height='68' rx='20' fill='#A8D3E6' stroke='#3E3A39' stroke-width='3'/><ellipse cx='336' cy='132' rx='10' ry='16' fill='#A8D3E6' stroke='#3E3A39' stroke-width='3'/><rect x='286' y='158' width='48' height='16' rx='4' fill='#FFFCF6' stroke='#3E3A39' stroke-width='3'/><rect x='368' y='95' width='44' height='68' rx='20' fill='#A8D3E6' stroke='#3E3A39' stroke-width='3'/><ellipse cx='364' cy='132' rx='10' ry='16' fill='#A8D3E6' stroke='#3E3A39' stroke-width='3'/><rect x='366' y='158' width='48' height='16' rx='4' fill='#FFFCF6' stroke='#3E3A39' stroke-width='3'/><text x='80' y='128' font-size='16' text-anchor='middle' fill='#3E3A39'>左</text><text x='160' y='128' font-size='16' text-anchor='middle' fill='#3E3A39'>右</text><text x='310' y='128' font-size='16' text-anchor='middle' fill='#3E3A39'>左</text><text x='390' y='128' font-size='16' text-anchor='middle' fill='#3E3A39'>右</text><text x='120' y='56' font-size='18' text-anchor='middle' fill='#3E3A39'>第 1 對</text><text x='350' y='56' font-size='18' text-anchor='middle' fill='#3E3A39'>第 2 對</text><text x='235' y='230' font-size='18' text-anchor='middle' fill='#3E3A39'>4 隻手套 → 2 對 → two pairs of gloves</text></svg>"
+      },
+      {
+       "t": "list",
+       "v": [
+        "<b>線索 1</b>：手套分左手、右手，兩隻要一起戴才有用 → 這樣的兩隻算 <b>a pair（一對）</b>。",
+        "<b>線索 2</b>：4 隻手套配成 2 組 → 我們數的是「對」，所以 pair 要變複數：<b>two pairs</b>。",
+        "<b>線索 3</b>：每一對裡面都有兩隻手套 → <b>gloves</b> 本身一直用複數，就算只有一對也是 a pair of glove<b>s</b>。",
+        "<b>結論</b>：I'll take <b>two pairs of gloves</b>."
+       ]
+      },
+      {
+       "t": "table",
+       "head": [
+        "中文",
+        "英文"
+       ],
+       "rows": [
+        [
+         "一雙手套／一雙襪子／一雙鞋",
+         "a pair of gloves／socks／shoes"
+        ],
+        [
+         "一條褲子／一條牛仔褲",
+         "a pair of pants／jeans"
+        ],
+        [
+         "一副眼鏡",
+         "a pair of glasses"
+        ],
+        [
+         "一頂帽子／一條圍巾／一件外套",
+         "a hat／a scarf／a jacket（不用 pair）"
+        ]
+       ]
+      },
+      {
+       "t": "chant",
+       "v": "成組一起用，才用 a pair of",
+       "sub": "中文說一雙、一條、一副，英文都是 a pair of；數幾對就在 pair 加 s"
+      },
+      {
+       "t": "trap",
+       "v": "反過來問也要會：<b>two pairs of socks 是幾隻襪子？</b> 2 對 × 每對 2 隻 ＝ <b>4 隻</b>。題目問 <b>How many socks?</b>（幾隻）就把對數乘 2；問 <b>How many pairs?</b>（幾對）就把隻數除以 2。不要看到 two 就直接回答「兩隻」。"
+      }
+     ]
+    },
+    {
+     "h": "❌ 有道理，但錯在哪？",
+     "body": [
+      {
+       "t": "trap",
+       "v": "「一對就是兩個東西。褲子只有一件，所以要說 a pant。」聽起來合理，但它漏看了一件事：褲子有<b>兩個褲管</b>，左腳一個、右腳一個，連在一起。"
+      },
+      {
+       "t": "vs",
+       "v": [
+        {
+         "h": "要用 a pair of",
+         "p": "兩個相同的部分要一起用：gloves、socks、shoes，還有連在一起的 pants、jeans、glasses"
+        },
+        {
+         "h": "不用 a pair of",
+         "p": "一次只用一個：a hat、a cap、a scarf。兩頂帽子就說 two hats，不說 a pair of hats"
+        }
+       ]
+      },
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：換一個數字，用同樣的方法算，在格子裡打答案（英文數字或阿拉伯數字都可以），按確認就會對答案。"
+      },
+      {
+       "t": "fill",
+       "id": "f1",
+       "q": "櫃台上有 8 隻襪子，剛好配成幾對？ I'll take ___ pairs of socks.",
+       "ans": [
+        "four",
+        "Four",
+        "4"
+       ],
+       "hint": "兩隻配成一對，8 隻可以配出幾組？",
+       "e": "8 隻襪子兩隻一組，配出 4 組，所以是 four pairs of socks。小心別寫成 eight pairs，那會是 16 隻。"
+      }
+     ]
+    },
+    {
+     "h": "📝 考試會這樣問",
+     "body": [
+      "考卷不會問你「手套怎麼說」，它會這樣出：",
+      {
+       "t": "list",
+       "v": [
+        "<b>例 1｜下列何者正確？</b><br>(A) a pair of glove　(B) two pair of shoes　(C) two pairs of jeans<br>→ (C)。(A) glove 要用複數；(B) 數兩對，pair 要加 s。",
+        "<b>例 2｜How much ___ these gloves?</b><br>→ 填 <b>are</b>，主詞 gloves 是複數。但如果說 How much <b>is</b> this pair of gloves?，主詞變成 pair（一對），就用 is。陷阱在「主詞到底是誰」。"
+       ]
+      },
+      {
+       "t": "guide",
+       "v": "看到 pair 先問自己：題目在數「幾對」，還是在說「這些東西」？主詞不同，be 動詞就不同。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "nav": "🛒 明天要買",
+   "intro": "買東西時決定要買，和說「明天要買」，都會用到 will。",
+   "cards": [
+    {
+     "h": "🗓️ 先猜：看時間線索",
+     "body": [
+      "週末前，你和爸爸在寫購物清單。爸爸說：明天要幫你買手套。",
+      "先猜：爸爸說的「買手套」，是<b>已經發生</b>、<b>每天都會做</b>，還是<b>還沒發生、明天才要做</b>？句子裡哪一個詞告訴你答案？想好再點。",
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：先看句子裡的時間詞，再點一個動詞。"
+      },
+      {
+       "t": "ask",
+       "id": "g2",
+       "q": "Tomorrow, Dad ___ a pair of gloves for me.",
+       "o": [
+        "buys",
+        "will buy",
+        "bought"
+       ],
+       "a": 1,
+       "e": "Tomorrow（明天）是還沒發生的事，用 will + 原形動詞：will buy。buys 是「平常、習慣」；bought 是已經買了。"
+      }
+     ]
+    },
+    {
+     "h": "🔑 正式一點說：will＋未來時間",
+     "body": [
+      {
+       "t": "tiles",
+       "v": [
+        {
+         "em": "➡️",
+         "h": "will + 原形動詞",
+         "p": "I'll（= I will）take it.／She'll（= She will）buy a cap."
+        },
+        {
+         "em": "🗓️",
+         "h": "未來時間線索",
+         "p": "tomorrow、tonight、this weekend、next week／next Sunday、later、soon"
+        },
+        {
+         "em": "🙅",
+         "h": "否定",
+         "p": "will not = won't：I won't buy that scarf."
+        },
+        {
+         "em": "❓",
+         "h": "問句",
+         "p": "Will you buy the jeans? → Yes, I will.／No, I won't."
+        }
+       ]
+      },
+      "完整例題：<b>Mom ___ (buy) a new jacket next Sunday.</b>",
+      {
+       "t": "list",
+       "v": [
+        "<b>找線索</b>：next Sunday（下週日）→ 還沒發生 → 未來。",
+        "<b>套規則</b>：未來用 will，will 後面接<b>原形</b>：will buy。",
+        "<b>檢查</b>：主詞是 Mom，但 will 後面不管主詞是誰，都不加 s。"
+       ]
+      },
+      "will 還有第二種用法：<b>在店裡看中東西，當場決定要買</b>。這時句子裡常常<b>沒有時間詞</b>，一樣用 I'll。",
+      {
+       "t": "list",
+       "v": [
+        "<b>例</b>：A: These socks are 100 dollars.　B: OK. <b>I'll take them.</b>",
+        "<b>為什麼用 will</b>：說這句話的時候還沒付錢，是「現在決定、接下來要做」的事，所以用 will。",
+        "<b>為什麼沒有時間詞也可以</b>：決定就在說話這一刻，不用另外講 tomorrow 或 next week。"
+       ]
+      },
+      {
+       "t": "guide",
+       "v": "所以找不到時間詞的時候別卡住：只要是「現在決定要買」，就用 I'll take it.／I'll take them."
+      }
+     ]
+    },
+    {
+     "h": "❌ 有道理，但錯在哪？",
+     "body": [
+      {
+       "t": "trap",
+       "v": "「主詞是 she，動詞要加 s，所以 She will buys a scarf.」聽起來照規則走，但錯在：<b>will 後面一律用原形</b>，加 s 的規則只用在現在簡單式。"
+      },
+      {
+       "t": "vs",
+       "v": [
+        {
+         "h": "現在簡單式（平常）",
+         "p": "She <b>buys</b> a scarf every winter."
+        },
+        {
+         "h": "未來（will）",
+         "p": "She <b>will buy</b> a scarf this weekend."
+        }
+       ]
+      },
+      "逛街的三句話：問價、回答、決定買。每一句都要先看<b>東西是單數還是複數</b>：",
+      {
+       "t": "table",
+       "head": [
+        "東西",
+        "問價",
+        "回答",
+        "決定買"
+       ],
+       "rows": [
+        [
+         "this scarf（單數）",
+         "How much <b>is</b> this scarf?",
+         "<b>It's</b> 200 dollars.",
+         "I'll take <b>it</b>."
+        ],
+        [
+         "these gloves（複數）",
+         "How much <b>are</b> these gloves?",
+         "<b>They're</b> 300 dollars.",
+         "I'll take <b>them</b>."
+        ]
+       ]
+      },
+      {
+       "t": "list",
+       "v": [
+        "<b>第 1 步</b>：看 this 還是 these。this＋單數名詞；these＋複數名詞。",
+        "<b>第 2 步</b>：單數配 is、回答用 It；複數配 are、回答用 They（They're ＝ They are）。",
+        "<b>第 3 步</b>：決定買的時候東西放在 take 後面當受詞，單數用 it，複數用 <b>them</b>（不能用 they）。"
+       ]
+      },
+      {
+       "t": "trap",
+       "v": "「價錢是 300 元，一個數字，所以回答用 It's」聽起來合理，但錯在：回答的主詞要跟著<b>問的東西</b>走，不是跟著價錢。問 these gloves（複數），就回答 They're 300 dollars."
+      },
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：在格子裡打一個英文單字，按確認就會自動對答案。"
+      },
+      {
+       "t": "fill",
+       "id": "f2",
+       "q": "Amy will ___ (wear) her new pair of shoes next week.（填一個字）",
+       "ans": [
+        "wear",
+        "Wear"
+       ],
+       "hint": "will 後面要接什麼形式的動詞？",
+       "e": "will 後面接原形動詞：will wear。就算主詞是 Amy，也不寫 wears。"
+      }
+     ]
+    },
+    {
+     "h": "📝 考試會這樣問",
+     "body": [
+      {
+       "t": "list",
+       "v": [
+        "<b>例 1｜I ___ a new cap next week.</b>　(A) buy　(B) bought　(C) will buy<br>→ (C)。先把 <b>next week</b> 圈起來，它告訴你是未來。",
+        "<b>例 2｜對話題：</b>A: These gloves are only 200 dollars. B: Great! I'll take ___.<br>→ 填 <b>them</b>。gloves 是複數，不能用 it。"
+       ]
+      },
+      {
+       "t": "guide",
+       "v": "口訣：先找時間詞，再看主詞和單複數。這兩步做完，Unit 6 的題目大多不會錯。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "s": "冬天好冷，你想買「一雙手套」，英文哪一個說法對？",
+   "o": [
+    "a glove pair",
+    "a pair of gloves",
+    "a pair of glove",
+    "two pair glove"
+   ],
+   "a": 1,
+   "e": "成組一起用的東西用 a pair of，後面的東西用複數：a pair of gloves。(A) 順序不對；(C) glove 少了 s；(D) 沒有 of，也不是一雙。",
+   "tag": "看懂"
+  },
+  {
+   "s": "店員把 6 隻襪子放在櫃台上，剛好可以配成幾雙？ Six socks make ___ pairs.",
+   "o": [
+    "six",
+    "two",
+    "twelve",
+    "three"
+   ],
+   "a": 3,
+   "e": "兩隻配成一對，6 隻配出 3 對：three pairs。(A) 把「隻」當成「對」；(B) 算錯；(C) 是把 6 再乘 2，那會變成 12 對＝24 隻。",
+   "tag": "看懂"
+  },
+  {
+   "s": "下列哪一樣東西，英文「不會」用 a pair of 來算？",
+   "o": [
+    "hat（帽子）",
+    "shoes（鞋子）",
+    "pants（長褲）",
+    "glasses（眼鏡）"
+   ],
+   "a": 0,
+   "e": "帽子一次只戴一頂，說 a hat。(B) 鞋子左右兩隻一起穿；(C) 褲子有兩個褲管連在一起；(D) 眼鏡有兩個鏡片連在一起，都用 a pair of。",
+   "tag": "看懂"
+  },
+  {
+   "s": "下面哪一句在說「還沒發生、之後要做」的事？",
+   "o": [
+    "I bought a cap yesterday.",
+    "I buy a cap every year.",
+    "I'll buy a cap tomorrow.",
+    "I have a cap now."
+   ],
+   "a": 2,
+   "e": "tomorrow 是明天，I'll（= I will）buy 是未來。(A) yesterday、bought 是過去；(B) every year 是習慣；(D) now 是現在的狀態。",
+   "tag": "看懂"
+  },
+  {
+   "s": "Amy needs two ___ of socks for the trip.",
+   "o": [
+    "pair",
+    "a pair",
+    "pairs",
+    "piece"
+   ],
+   "a": 2,
+   "e": "數的是兩對，pair 要變複數：two pairs of socks。(A) 少了 s；(B) two 和 a 不能一起用；(D) 襪子不用 piece 來算。",
+   "tag": "課本"
+  },
+  {
+   "s": "A: How much are these gloves?　B: ___ are 300 dollars.",
+   "o": [
+    "They",
+    "It",
+    "This",
+    "He"
+   ],
+   "a": 0,
+   "e": "these gloves 是複數，代名詞用 They，後面也配 are。(B)(C) 是單數；(D) He 指人。",
+   "tag": "課本"
+  },
+  {
+   "s": "My brother ___ a new pair of shoes next Saturday.",
+   "o": [
+    "buys",
+    "bought",
+    "buying",
+    "will buy"
+   ],
+   "a": 3,
+   "e": "next Saturday 是未來，用 will + 原形：will buy。(A) 是現在簡單式；(B) 是過去式；(C) 前面沒有 be 動詞，不能單獨當動詞。",
+   "tag": "課本"
+  },
+  {
+   "s": "I like this scarf. I'll take ___.",
+   "o": [
+    "them",
+    "it",
+    "they",
+    "its"
+   ],
+   "a": 1,
+   "e": "this scarf 是單數，當受詞用 it。(A) them 用在複數，例如 these socks；(C) they 是主格，不能放在動詞後面；(D) its 是「它的」。",
+   "tag": "課本"
+  },
+  {
+   "s": "下列哪一個句子正確？",
+   "o": [
+    "Ken will go shopping this weekend.",
+    "Ken will goes shopping this weekend.",
+    "Ken wills go shopping this weekend.",
+    "Ken will going shopping this weekend."
+   ],
+   "a": 0,
+   "e": "will 後面接原形動詞，will 本身也不加 s：will go。(B) goes 不能接在 will 後面；(C) will 不加 s；(D) will 後面不接 V-ing。",
+   "tag": "課本"
+  },
+  {
+   "s": "閱讀後回答：",
+   "src": "Mia's Shopping List (this Saturday)<br>- two pairs of socks<br>- a scarf<br>- a pair of jeans",
+   "s2": "How many socks will Mia buy?",
+   "o": [
+    "Two.",
+    "Three.",
+    "One.",
+    "Four."
+   ],
+   "a": 3,
+   "e": "清單寫 two pairs of socks，一對有 2 隻，2 對就是 4 隻。(A) 把「對」當成「隻」；(B)(C) 都不符合清單。這題要算兩步：先找到 two pairs，再換成隻數。",
+   "tag": "段考挑戰"
+  },
+  {
+   "s": "閱讀後回答：",
+   "src": "Mia's Shopping List (this Saturday)<br>- two pairs of socks<br>- a scarf<br>- a pair of jeans",
+   "s2": "According to the list, which is true?（根據清單，何者正確？）",
+   "o": [
+    "Mia will buy two scarves.",
+    "Mia will buy a pair of jeans and a scarf.",
+    "Mia bought the things last Saturday.",
+    "Mia will buy a pair of glasses."
+   ],
+   "a": 1,
+   "e": "清單上有 a pair of jeans 和 a scarf，(B) 正確。(A) 只有 a scarf，一條；(C) 清單寫 this Saturday，是還沒去買的未來，不是 last Saturday；(D) 清單上沒有眼鏡。",
+   "tag": "段考挑戰"
+  },
+  {
+   "s": "關於 a pair of 和 will，下列敘述何者「錯誤」？",
+   "o": [
+    "a pair of pants 指的是一條褲子",
+    "two pairs of shoes 一共有四隻鞋",
+    "褲子只有一件，所以可以說 a pant",
+    "will 後面的動詞一律用原形"
+   ],
+   "a": 2,
+   "e": "題目問「錯誤」。褲子有兩個褲管連在一起，英文要說 pants 或 a pair of pants，沒有 a pant 的說法，所以 (C) 錯。(A)(B)(D) 都正確。",
+   "tag": "段考挑戰"
+  }
+ ],
+ "flash": [
+  [
+   "gloves",
+   "手套（一雙＝a pair of gloves）",
+   "en-US"
+  ],
+  [
+   "socks",
+   "襪子",
+   "en-US"
+  ],
+  [
+   "pants",
+   "長褲（一條＝a pair of pants）",
+   "en-US"
+  ],
+  [
+   "glasses",
+   "眼鏡（一副＝a pair of glasses）",
+   "en-US"
+  ],
+  [
+   "scarf",
+   "圍巾（a scarf，不用 pair）",
+   "en-US"
+  ],
+  [
+   "a pair of",
+   "一雙；一條；一副（成組一起用的東西）",
+   "en-US"
+  ],
+  [
+   "two pairs of shoes",
+   "兩雙鞋（pair 加 s，shoes 也是複數）",
+   "en-US"
+  ],
+  [
+   "I'll take them.",
+   "這些我要買了（東西是複數用 them）",
+   "en-US"
+  ],
+  [
+   "tomorrow",
+   "明天",
+   "en-US"
+  ],
+  [
+   "next week",
+   "下週",
+   "en-US"
+  ]
+ ],
+ "story": {
+  "title": "商店街購物大作戰",
+  "ava": "🛍️",
+  "intro": [
+   "週末的商店街大特價，你拿著購物清單出門，卻發現三個搗蛋鬼把商品全弄亂了。",
+   "只有把「一雙一對」和 I'll take 說對，店員才肯結帳。跟著 Momo 學姊，出發！"
+  ],
+  "end": "三個搗蛋鬼都被打敗了！你提著兩雙手套、一條牛仔褲走出商店街，Momo 學姊幫你拍手：Unit 6，過關！",
+  "cont": "還有搗蛋鬼溜走了……回去看看解析，數清楚是幾「對」，再來把牠抓回來！",
+  "acts": {
+   "看懂": {
+    "name": "亂配對襪子怪",
+    "ava": "🧦",
+    "intro": "「嘿嘿，左腳配右腳？我全部打散了！」先用最基本的配對打敗牠。",
+    "win": "襪子怪乖乖把襪子兩隻兩隻排好：「好啦，你真的會數幾雙。」"
+   },
+   "課本": {
+    "name": "收銀機器人",
+    "ava": "🤖",
+    "intro": "「句子文法不對，無法結帳！」它會檢查每一個 s、每一個 will。",
+    "win": "收銀機叮的一聲：「文法正確，結帳成功！」"
+   },
+   "段考挑戰": {
+    "name": "折扣魔王",
+    "ava": "👹",
+    "intro": "「想拿到折扣？先讀懂我的清單和題組！」",
+    "win": "魔王丟下折價券：「看得懂清單又算得出幾雙，算你厲害。」"
+   }
+  }
+ },
+ "quizHow": "一共 12 題，每題點一個答案，馬上看得到解析。前 4 題是暖身，中間 5 題是課本程度，最後 3 題是段考等級，會越來越難。看到 pair，先想「是幾對」；看到時間詞，先想「是不是未來」。",
+ "assets": [
+  {
+   "from": "/Users/teddylee/learning-weekly/packs/2026-12-21-3d/w8-eng-1221/w8-eng-1221-web.mp4",
+   "to": "w8-eng-1221.mp4"
+  },
+  {
+   "from": "/Users/teddylee/learning-weekly/packs/2026-12-21-3d/w8-eng-1221/w8-eng-1221-poster.jpg",
+   "to": "w8-eng-1221.jpg"
+  }
+ ]
+}
