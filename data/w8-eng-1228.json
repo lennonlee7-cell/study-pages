@@ -1,0 +1,702 @@
+{
+ "id": "w8-eng-1228",
+ "kid": "大女兒",
+ "grade": "國二",
+ "subject": "英文",
+ "version": "翰林",
+ "range": "Unit 6 I'll Take Two Pairs of Gloves（Grammar Focus 1、2、Usage）",
+ "exam": "12/28 週",
+ "art": "pencil",
+ "title": "手套市集的未來計畫",
+ "icon": "🧤",
+ "guide": {
+  "ava": "🧣",
+  "name": "圍巾學姊"
+ },
+ "home": {
+  "intro": "嗨，我是圍巾學姊！這週帶妳逛冬季市集，順便把「未來式」和四個「花」一次搞懂。",
+  "cards": [
+   {
+    "h": "🎯 這週學什麼",
+    "body": [
+     {
+      "t": "list",
+      "v": [
+       "<b>未來式</b>：will 和 be going to 的肯定、否定、疑問",
+       "<b>How long</b>：問「多久」",
+       "<b>四個「花」</b>：spend、cost、pay、take 怎麼分"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "🗺️ 怎麼用這份（約 15 分鐘）",
+    "body": [
+     {
+      "t": "list",
+      "v": [
+       "先看兩站：每站都會先請妳猜，再告訴妳規則和理由",
+       "站內小題點一點、填一填，馬上知道對不對",
+       "最後闖關 12 題，越後面越像考卷"
+      ]
+     },
+     {
+      "t": "guide",
+      "v": "這裡的例句都是學姊自己寫的。方法是通用技巧，讀這一課時照用就行。"
+     }
+    ]
+   }
+  ]
+ },
+ "stations": [
+  {
+   "id": "s1",
+   "nav": "🔮 未來式",
+   "intro": "還沒發生的事，英文怎麼說？先從店裡的一句話開始。",
+   "cards": [
+    {
+     "h": "🧤 先猜：在店裡怎麼說？",
+     "body": [
+      "妳在市集試戴一副手套，很喜歡，<b>當場決定</b>要買。",
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：先憑感覺點一個選項，點完馬上看到對錯和解析。"
+      },
+      {
+       "t": "ask",
+       "id": "g1",
+       "q": "妳在店裡試戴一副手套，當場決定要買。哪一句最像妳會對店員說的？",
+       "o": [
+        "I take them yesterday.",
+        "I'll take them.",
+        "I taking them."
+       ],
+       "a": 1,
+       "e": "答案是 I'll take them.。I'll 是 I will 的縮寫；take 在店裡是「買下」的意思。買一個東西說 I'll take it.，手套是一雙（複數）所以說 them。第一句的 yesterday 是昨天，和「現在決定」對不上；第三句少了 be 動詞，不成句。"
+      },
+      "<b>規則一：will + 原形動詞</b><br>I will → <b>I'll</b>（縮寫）。<b>I'll take it.</b> 是店裡「我要買這個」的常用說法，買複數的東西就說 <b>I'll take them.</b>",
+      {
+       "t": "table",
+       "head": [
+        "",
+        "will",
+        "be going to"
+       ],
+       "rows": [
+        [
+         "肯定",
+         "She will buy a hat.",
+         "She is going to buy a hat."
+        ],
+        [
+         "否定",
+         "She won't buy a hat.<br>（won't = will not）",
+         "She isn't going to buy a hat."
+        ],
+        [
+         "疑問",
+         "Will she buy a hat?",
+         "Is she going to buy a hat?"
+        ]
+       ]
+      },
+      "<b>規則二：be going to + 原形動詞</b><br>be 動詞要跟著主詞變：",
+      {
+       "t": "table",
+       "head": [
+        "主詞",
+        "be 動詞"
+       ],
+       "rows": [
+        [
+         "I",
+         "am"
+        ],
+        [
+         "he / she / it / 單數名詞",
+         "is"
+        ],
+        [
+         "we / you / they / 複數名詞",
+         "are"
+        ]
+       ]
+      },
+      "<b>為什麼後面都用原形？</b><br>will 是助動詞，和妳學過的 can 一樣，後面的動詞不變化。be going to 裡會變的是 be 動詞，to 後面接原形。",
+      {
+       "t": "guide",
+       "v": "兩個都表示未來，很多時候可以互換。當場決定常用 will，早就計畫好的事常用 be going to。<br>常見的未來時間線索：tomorrow、tonight、next week、this weekend。"
+      }
+     ]
+    },
+    {
+     "h": "🔍 例題：一步一步來",
+     "body": [
+      "<b>題目：</b>Tom ___ (not / visit) his grandma next Sunday.（用 be going to）",
+      {
+       "t": "list",
+       "v": [
+        "<b>第 1 步，找時間線索：</b>next Sunday 是「下週日」，還沒發生，所以用未來式。",
+        "<b>第 2 步，看主詞：</b>Tom 是一個人（單數），be 動詞用 is。",
+        "<b>第 3 步，加否定：</b>not 放在 be 動詞後面，is not 縮寫成 isn't，變成 isn't going to。",
+        "<b>第 4 步，接動詞：</b>to 後面用原形，所以是 visit，不加 s、不加 ing。",
+        "<b>答案：</b>Tom <b>isn't going to visit</b> his grandma next Sunday."
+       ]
+      },
+      {
+       "t": "trap",
+       "v": "主詞是 I 的時候，否定寫 I <b>am not</b> going to …，或縮寫成 I'm not going to …。沒有 amn't 這個字。"
+      },
+      "<b>換成疑問句：</b>把 be 動詞搬到最前面。<br>Is Tom going to visit his grandma next Sunday?<br>回答：Yes, he is. / No, he isn't.",
+      "<b>will 的疑問句：</b>把 will 搬到最前面。<br>Will Tom visit his grandma?<br>回答：Yes, he will. / No, he won't."
+     ]
+    },
+    {
+     "h": "🤔 有道理但錯的想法",
+     "body": [
+      "同學小安這樣寫：<b>He will goes to the market tomorrow.</b>",
+      "她的理由是：「主詞是 he，動詞要加 s 啊！」這個理由在現在式是對的（He goes to school every day.）。",
+      "<b>錯在哪一步？</b>句子裡有 will。拿 can 來比：我們說 He can swim，不說 He can swims。will 和 can 都是助動詞，後面一律用原形。",
+      {
+       "t": "vs",
+       "v": [
+        {
+         "h": "❌ He will goes …",
+         "p": "will 後面的動詞加了 s"
+        },
+        {
+         "h": "✅ He will go …",
+         "p": "will + 原形，主詞是誰都一樣"
+        }
+       ]
+      },
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：在格子裡打英文（兩個字），打完按確認，系統會自動對答案。"
+      },
+      {
+       "t": "fill",
+       "id": "f1",
+       "q": "用 will 的否定縮寫完成句子：It is raining. She ___ (not / go) to the market tonight.",
+       "ans": [
+        "won't go",
+        "won’t go",
+        "will not go"
+       ],
+       "hint": "will not 的縮寫是什麼？後面的動詞要不要變？",
+       "e": "won't go。tonight 是未來的時間；will not 縮寫成 won't，後面接原形 go，不寫 goes。"
+      },
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：點一個選項，立刻知道對錯。"
+      },
+      {
+       "t": "ask",
+       "id": "g2",
+       "q": "My cousins ___ going to sell cookies at the market next week.",
+       "o": [
+        "is",
+        "are",
+        "am"
+       ],
+       "a": 1,
+       "e": "主詞 My cousins 是複數，be 動詞用 are。is 配單數，am 只配 I。"
+      }
+     ]
+    },
+    {
+     "h": "📝 考試會這樣問",
+     "body": [
+      "考卷喜歡用「何者<b>錯誤</b>」「何者<b>正確</b>」這種字眼，先圈起來再作答。",
+      "<b>例 1：下列哪一個句子文法「錯誤」？</b><br>Will he joins us?（錯）→ Will he join us?（對）<br>要抓的地方：will 後面的動詞有沒有偷偷加 s。",
+      "<b>例 2：下列何者「正確」？</b><br>They isn't going to come.（錯）→ They aren't going to come.（對）<br>要抓的地方：be 動詞有沒有跟主詞配對。",
+      {
+       "t": "trap",
+       "v": "看到「錯誤」兩個字，要選的是<b>錯的那句</b>。很多人會順手選第一個看起來對的句子。"
+      },
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：注意題目問的是「錯誤」的句子，點一個選項。"
+      },
+      {
+       "t": "ask",
+       "id": "g3",
+       "q": "下列哪一個句子文法「錯誤」？",
+       "o": [
+        "Will they come to the party?",
+        "I'm not going to buy it.",
+        "Will she buys the gloves?"
+       ],
+       "a": 2,
+       "e": "Will she buys … 錯了，will 後面要用原形 buy。另外兩句都正確：Will + 主詞 + 原形；I'm not going to + 原形。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "nav": "💰 四個花",
+   "intro": "中文都叫「花」，英文卻有四個字。關鍵只有一個：看主詞。",
+   "cards": [
+    {
+     "h": "💸 先猜：主詞是手套",
+     "body": [
+      "妳想說「這副手套花了我 300 元」，句子用 The gloves 開頭。",
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：先猜一個，點下去看解析。"
+      },
+      {
+       "t": "ask",
+       "id": "g4",
+       "q": "The gloves ___ me NT$300.（這副手套花了我 300 元）",
+       "o": [
+        "spent",
+        "cost",
+        "paid"
+       ],
+       "a": 1,
+       "e": "主詞 The gloves 是「東西」，要用 cost。spend 和 pay 的主詞都必須是「人」，因為掏錢的是人。"
+      },
+      "<b>規則：先看主詞是誰，再看花的是錢還是時間。</b>",
+      {
+       "t": "table",
+       "head": [
+        "動詞",
+        "主詞",
+        "句型",
+        "過去式"
+       ],
+       "rows": [
+        [
+         "spend",
+         "人",
+         "人 + spend + 錢／時間 + on 名詞<br>人 + spend + 錢／時間 + V-ing",
+         "spent"
+        ],
+        [
+         "cost",
+         "物",
+         "物 + cost +（人）+ 錢",
+         "cost（不變）"
+        ],
+        [
+         "pay",
+         "人",
+         "人 + pay + 錢 + for 物",
+         "paid"
+        ],
+        [
+         "take",
+         "It",
+         "It takes +（人）+ 時間 + to 原形動詞",
+         "took"
+        ]
+       ]
+      },
+      "<b>現在式的 cost：</b>主詞是單數要加 s（This cap <b>costs</b> NT$200.）；主詞是複數不加（The gloves <b>cost</b> NT$300.）。",
+      {
+       "t": "svg",
+       "v": "<svg viewBox='0 0 470 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='470' height='260' fill='#FFFCF6'/><rect x='12' y='15' width='160' height='64' rx='10' fill='#A8D3E6' stroke='#3E3A39' stroke-width='3'/><text x='92' y='53' font-size='17' text-anchor='middle' fill='#3E3A39'>人：Amy</text><text x='188' y='53' font-size='15' fill='#3E3A39'>spent NT$300 on the gloves.</text><rect x='12' y='98' width='160' height='64' rx='10' fill='#F6D27A' stroke='#3E3A39' stroke-width='3'/><text x='92' y='136' font-size='17' text-anchor='middle' fill='#3E3A39'>物：The gloves</text><text x='188' y='136' font-size='15' fill='#3E3A39'>cost Amy NT$300.</text><rect x='12' y='181' width='160' height='64' rx='10' fill='#B9DAA5' stroke='#3E3A39' stroke-width='3'/><text x='92' y='219' font-size='17' text-anchor='middle' fill='#3E3A39'>It（花時間）</text><text x='188' y='219' font-size='15' fill='#3E3A39'>took Amy 10 minutes to buy them.</text></svg>"
+      },
+      "圖裡三句都在講 Amy 買手套。前兩句花的是 NT$300，第三句花的是 10 分鐘；左邊的主詞不同，動詞就跟著換。",
+      "<b>為什麼這樣分？</b>會掏錢、花時間的是「人」，所以 spend、pay 配人；東西只能「值」多少錢，所以 cost 配物；時間的句子用 It 開頭，真正在做的事放在後面的 to + 原形。",
+      {
+       "t": "list",
+       "v": [
+        "<b>pay 要看 for：</b>Amy paid NT$500 <b>for</b> the gloves.",
+        "<b>spend 看 on 或 V-ing：</b>Amy spent NT$500 <b>on</b> the gloves. / Amy spent an hour <b>shopping</b>.",
+        "<b>pay 只接錢</b>，不接時間。"
+       ]
+      },
+      {
+       "t": "chant",
+       "v": "人 spend、人 pay，物 cost，It takes 時間 to",
+       "sub": "pay 配 for；spend 配 on 或 V-ing"
+      }
+     ]
+    },
+    {
+     "h": "🔍 例題與迷思",
+     "body": [
+      "<b>例題 1：</b>My sister ___ two hours ___ (do) her homework last night.",
+      {
+       "t": "list",
+       "v": [
+        "<b>第 1 步，看主詞：</b>My sister 是人。cost 的主詞要是物，take 的主詞要是 It，所以只剩 spend 和 pay。",
+        "<b>第 2 步，看花什麼：</b>two hours 是時間。pay 只接錢，所以選 spend。",
+        "<b>第 3 步，看時間：</b>last night 是過去，spend 的過去式是 spent。",
+        "<b>第 4 步，看後面的動詞：</b>spend + 時間後面接 V-ing，所以是 doing。",
+        "<b>答案：</b>My sister <b>spent</b> two hours <b>doing</b> her homework last night."
+       ]
+      },
+      "<b>例題 2：</b>It ___ me thirty minutes ___ (walk) to school every day.",
+      {
+       "t": "list",
+       "v": [
+        "<b>第 1 步：</b>主詞是 It，後面是時間 thirty minutes，所以用 take。",
+        "<b>第 2 步：</b>every day 是現在的習慣，It 是第三人稱單數，所以寫 takes。",
+        "<b>第 3 步：</b>It takes 的句型後面是 to + 原形，所以是 to walk。",
+        "<b>答案：</b>It <b>takes</b> me thirty minutes <b>to walk</b> to school every day."
+       ]
+      },
+      "<b>有道理但錯的想法：</b>小安寫 The gloves spent me NT$300.。她想的是「spend 就是花，沒錯啊」，這一步對。錯在沒看主詞：The gloves 是東西，手套不會自己掏錢。主詞是物要用 cost：The gloves cost me NT$300.",
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：點一個選項，立刻知道對錯。"
+      },
+      {
+       "t": "ask",
+       "id": "g5",
+       "q": "句子「The gloves cost Amy NT$300.」的主詞是「人」還是「物」？所以動詞用哪一個？",
+       "o": [
+        "主詞是人，所以用 spent",
+        "主詞是物，所以用 cost",
+        "主詞是 It，所以用 took"
+       ],
+       "a": 1,
+       "e": "主詞是 The gloves（物），所以用 cost。Amy 在這句裡是付錢的人，放在 cost 後面，不是主詞。"
+      },
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：在格子裡打一個英文字，打完按確認。下面兩題都一樣。"
+      },
+      {
+       "t": "fill",
+       "id": "f2",
+       "q": "It ___ (take) Dad two hours to cook dinner yesterday.",
+       "ans": [
+        "took"
+       ],
+       "hint": "yesterday 是過去，take 的過去式是？",
+       "e": "took。主詞 It 加時間用 take；yesterday 是過去，所以用過去式 took。"
+      },
+      {
+       "t": "fill",
+       "id": "f3",
+       "q": "Jenny spends thirty minutes ___ (read) every night.",
+       "ans": [
+        "reading"
+       ],
+       "hint": "spend + 時間後面的動詞要變什麼形式？",
+       "e": "reading。spend + 時間 + V-ing，不能寫 to read。"
+      }
+     ]
+    },
+    {
+     "h": "⏱️ How long 問多久",
+     "body": [
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：先猜一個，點下去看解析。"
+      },
+      {
+       "t": "ask",
+       "id": "g7",
+       "q": "A: ___ are you going to stay in Hualien?　B: For three days.",
+       "o": [
+        "How long",
+        "How much",
+        "How often"
+       ],
+       "a": 0,
+       "e": "回答是 For three days（三天），是一段時間，所以問 How long。How much 問價錢或數量，How often 問多久一次。"
+      },
+      "<b>規則：How long 問「一段時間有多長」。</b>回答裡有一段時間（three days、twenty minutes），問句就是 How long。",
+      {
+       "t": "table",
+       "head": [
+        "問句",
+        "回答"
+       ],
+       "rows": [
+        [
+         "How long does it take you to walk to school?",
+         "It takes me twenty minutes."
+        ],
+        [
+         "How long does it take to get to school by bus?<br>（沒特別說誰，you 可以省略）",
+         "It takes about ten minutes."
+        ],
+        [
+         "How long will you stay in Tainan?",
+         "For three days."
+        ],
+        [
+         "How long are you going to stay there?",
+         "For a week."
+        ]
+       ]
+      },
+      "<b>為什麼回答不一樣？</b>問 How long does it take … 時，用 <b>It takes + 時間</b> 回答，問句和答句都用 take。問 How long will you stay／are you going to stay 這類「停留多久」的問題，常用 <b>for + 時間</b> 回答。",
+      {
+       "t": "trap",
+       "v": "How long does it <b>takes</b> …?（錯）→ How long does it <b>take</b> …?（對）。does 已經幫忙表示第三人稱單數，後面的動詞要用原形 take。"
+      },
+      {
+       "t": "vs",
+       "v": [
+        {
+         "h": "How long",
+         "p": "問時間多久：It takes ten minutes. / For two days."
+        },
+        {
+         "h": "How much",
+         "p": "問價錢：It costs NT$200."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "📝 考試會這樣問",
+     "body": [
+      "<b>例 1：選出「正確」的答案</b><br>Ben spent an hour ___ his homework.<br>答案是 <b>doing</b>，不是 to do。<br>要抓的地方：spend 後面接 V-ing；It takes 後面才是 to + 原形。",
+      "<b>例 2：下列何者「錯誤」？</b><br>The book paid me NT$250.（錯）→ The book cost me NT$250.（對）<br>要抓的地方：pay 的主詞必須是人，東西當主詞用 cost。",
+      {
+       "t": "trap",
+       "v": "考卷最愛把 spend … V-ing 和 It takes … to V 混在一起考。先看主詞是「人」還是「It」，再決定後面的動詞形式。"
+      },
+      {
+       "t": "how",
+       "v": "📝 怎麼作答：點一個選項，立刻知道對錯。"
+      },
+      {
+       "t": "ask",
+       "id": "g8",
+       "q": "It took Sam forty minutes ___ his room.",
+       "o": [
+        "cleaning",
+        "to clean",
+        "cleaned"
+       ],
+       "a": 1,
+       "e": "主詞是 It，句型是 It takes + 人 + 時間 + to 原形，所以是 to clean。cleaning 是配 spend 的；cleaned 是過去式，不能放在這裡。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "s": "妳在店裡看到一頂很喜歡的帽子，當場決定要買。妳會對店員說哪一句？",
+   "o": [
+    "I take it yesterday.",
+    "I'll take it.",
+    "I'll takes it.",
+    "I'm take it."
+   ],
+   "a": 1,
+   "e": "I'll take it. 是店裡「我要買這個」的常用說法，I'll = I will。A 的 yesterday 是昨天，和現在決定不合；C 的 will 後面要用原形，不能加 s；D 的 be 動詞後面不能直接放原形動詞。",
+   "tag": "看懂"
+  },
+  {
+   "s": "We ___ going to visit Grandpa this weekend.",
+   "o": [
+    "is",
+    "am",
+    "are",
+    "be"
+   ],
+   "a": 2,
+   "e": "主詞 We 是複數，be 動詞用 are。is 配 he / she / it；am 只配 I；be 是原形，不能直接放在主詞後面。",
+   "tag": "看懂"
+  },
+  {
+   "s": "妳想問同學「搭公車到學校要多久」，應該怎麼問？",
+   "o": [
+    "How long does it take to get to school by bus?",
+    "How much does it cost to get to school by bus?",
+    "How often do you take the bus to school?",
+    "How long does it takes to get to school by bus?"
+   ],
+   "a": 0,
+   "e": "問「多久」用 How long does it take …?。B 問的是要花多少錢；C 問的是多久搭一次；D 的 does 後面要用原形 take，不能寫 takes。",
+   "tag": "看懂"
+  },
+  {
+   "s": "This cap ___ NT$200.",
+   "o": [
+    "spends",
+    "pays",
+    "takes",
+    "costs"
+   ],
+   "a": 3,
+   "e": "主詞 This cap 是東西，後面是錢，用 cost；主詞單數、現在式，所以寫 costs。spend 和 pay 的主詞要是人；take 是 It takes + 時間的句型，不接錢。",
+   "tag": "看懂"
+  },
+  {
+   "s": "Kevin ___ play basketball tomorrow. He has a cold.",
+   "o": [
+    "doesn't going to",
+    "won't plays",
+    "isn't going to",
+    "aren't going to"
+   ],
+   "a": 2,
+   "e": "Kevin 是單數，be going to 的否定是 isn't going to，後面接原形 play。A 的 be going to 要用 be 動詞否定，不是 doesn't；B 後面又多了一個 play 而且加了 s；D 的 aren't 配複數主詞。",
+   "tag": "課本"
+  },
+  {
+   "s": "A: ___ your parents going to buy a new car?　B: Yes, they are.",
+   "o": [
+    "Are",
+    "Will",
+    "Is",
+    "Do"
+   ],
+   "a": 0,
+   "e": "句子裡有 going to，疑問句要把 be 動詞放最前面；your parents 是複數，用 Are，回答 they are 也對得上。Will 後面直接接原形，不會有 going to；Is 配單數；Do 不能和 going to 搭配。",
+   "tag": "課本"
+  },
+  {
+   "s": "Lily ___ NT$500 ___ the gloves last week.",
+   "o": [
+    "cost; on",
+    "paid; on",
+    "took; for",
+    "spent; on"
+   ],
+   "a": 3,
+   "e": "主詞 Lily 是人，花的是錢，可用 spend 或 pay；spend 配 on，pay 配 for，所以 spent … on 正確。A 的 cost 主詞要是物；B 的 paid 要配 for；C 的 took 用在 It takes + 時間。",
+   "tag": "課本"
+  },
+  {
+   "s": "It ___ me about twenty minutes ___ to the night market every Friday.",
+   "o": [
+    "spends; walking",
+    "takes; to walk",
+    "takes; walking",
+    "costs; to walk"
+   ],
+   "a": 1,
+   "e": "主詞是 It、後面是時間，用 take；every Friday 是現在的習慣，寫 takes；句型後面是 to + 原形。A 的 spend 主詞要是人；C 的 V-ing 是配 spend 的；D 的 cost 接的是錢，不是時間。",
+   "tag": "課本"
+  },
+  {
+   "s": "My brother ___ NT$800 for the shoes yesterday.",
+   "o": [
+    "cost",
+    "took",
+    "pays",
+    "paid"
+   ],
+   "a": 3,
+   "e": "主詞 My brother 是人，後面有錢和 for，用 pay；yesterday 是過去，pay 的過去式是 paid。A 的 cost 主詞要是物；B 的 took 接時間；C 的 pays 是現在式，和 yesterday 不合。",
+   "tag": "課本"
+  },
+  {
+   "s": "閱讀後回答：",
+   "src": "Mia is going to visit her aunt in Tainan this Saturday. She will take the train, and it takes about two hours. She is going to stay there for two days. Her aunt's birthday is on Sunday, so Mia bought a scarf for her. It cost NT$350.",
+   "s2": "根據短文，下列何者「正確」？",
+   "o": [
+    "Mia spent NT$350 on the scarf.",
+    "Mia will stay in Tainan for two hours.",
+    "It takes Mia two days to get to Tainan by train.",
+    "Mia is going to buy a scarf this Saturday."
+   ],
+   "a": 0,
+   "e": "短文說 It cost NT$350，換成人當主詞就是 Mia spent NT$350 on the scarf.。B、C 把兩個時間對調了：搭火車是 two hours，停留是 two days。D 錯在 bought 是過去式，圍巾已經買好了，不是星期六才要買。",
+   "tag": "段考挑戰"
+  },
+  {
+   "s": "下列哪一個句子文法「錯誤」？",
+   "o": [
+    "Will he join us for dinner tonight?",
+    "They aren't going to watch the movie.",
+    "Ben spent an hour to do his homework.",
+    "How long will you stay in Japan?"
+   ],
+   "a": 2,
+   "e": "spend + 時間後面要接 V-ing，應該寫 Ben spent an hour doing his homework.；to + 原形是 It takes 的句型。A 是 Will + 主詞 + 原形，正確；B 的 They 配 aren't，正確；D 用 How long 問停留多久，正確。",
+   "tag": "段考挑戰"
+  },
+  {
+   "s": "The jacket cost Amy NT$900. 下列哪一句和這句意思相同，而且文法正確？",
+   "o": [
+    "Amy paid NT$900 on the jacket.",
+    "Amy spent NT$900 on the jacket.",
+    "It took Amy NT$900 to buy the jacket.",
+    "The jacket spent Amy NT$900."
+   ],
+   "a": 1,
+   "e": "先把主詞從物（The jacket）換成人（Amy），再選配人的動詞：spend + 錢 + on 物。A 的 pay 要配 for，不是 on；C 的 It takes 接的是時間，不是錢；D 的 spend 主詞不能是東西。",
+   "tag": "段考挑戰"
+  }
+ ],
+ "flash": [
+  [
+   "gloves",
+   "手套（一雙手套：a pair of gloves）",
+   "en-US"
+  ],
+  [
+   "I'll take it.",
+   "（在店裡）我要買這個。",
+   "en-US"
+  ],
+  [
+   "won't",
+   "will not 的縮寫",
+   "en-US"
+  ],
+  [
+   "be going to + 原形動詞",
+   "打算、將要；be 跟主詞變 am / is / are"
+  ],
+  [
+   "spend 的句型",
+   "人 + spend + 錢／時間 + on 名詞 或 V-ing（過去式 spent）"
+  ],
+  [
+   "cost 的句型",
+   "物 + cost +（人）+ 錢（過去式 cost 不變）"
+  ],
+  [
+   "pay 的句型",
+   "人 + pay + 錢 + for 物（過去式 paid）"
+  ],
+  [
+   "take 的句型",
+   "It takes +（人）+ 時間 + to 原形動詞（過去式 took）"
+  ],
+  [
+   "How long …?",
+   "問「多久」：It takes + 時間／For + 時間"
+  ]
+ ],
+ "story": {
+  "title": "冬季市集大冒險",
+  "ava": "🎪",
+  "intro": [
+   "冬季市集今晚開張。妳口袋裡有零用錢，心裡有一張購物清單。",
+   "可是三個攤位的老闆都很愛出題，答對才肯把東西賣給妳。圍巾學姊陪妳一攤一攤闖過去。"
+  ],
+  "end": "三個攤位全部過關！妳戴著新手套、新帽子走出市集，未來式和四個「花」都收進口袋了。",
+  "cont": "還有攤位老闆等著妳回來挑戰。回去再看一次兩站的重點，下次把他們全部打倒！",
+  "acts": {
+   "看懂": {
+    "name": "手套攤的阿毛",
+    "ava": "🧤",
+    "intro": "阿毛老闆笑咪咪地說：「先來幾題暖身，答對就讓妳試戴！」",
+    "win": "阿毛把手套遞給妳：「不錯嘛，下一攤可沒這麼簡單喔。」"
+   },
+   "課本": {
+    "name": "帽子攤的算盤姊",
+    "ava": "🧮",
+    "intro": "算盤姊撥著算盤：「誰花錢、花多久，妳分得清楚嗎？」",
+    "win": "算盤姊點點頭：「帳算得很清楚，這頂帽子算妳便宜一點。」"
+   },
+   "段考挑戰": {
+    "name": "市集管理員考卷伯",
+    "ava": "📜",
+    "intro": "考卷伯攤開一張長長的紙：「最後三題，是段考等級的喔。」",
+    "win": "考卷伯蓋下通關章：「這種程度，段考沒問題！」"
+   }
+  }
+ },
+ "quizHow": "一共 12 題，每題四個選項只有一個對。前 4 題是暖身，中間 5 題是課本程度，最後 3 題是段考等級，會越來越難。看到「錯誤」「正確」這種字眼要先看清楚再選，答完每題都有解析。"
+}
