@@ -712,7 +712,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w8-eng-1221",
@@ -726,7 +727,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w8-math-1221",
@@ -740,7 +742,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w8-sci-1221",
@@ -754,7 +757,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w8-hist-1221",
@@ -768,7 +772,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w8-geo-1221",
@@ -782,7 +787,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w8-civ-1221",
@@ -796,7 +802,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w4-chi-1221",
@@ -810,7 +817,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w4-math-1221",
@@ -824,7 +832,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w4-sci-1221",
@@ -838,7 +847,8 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
   },
   {
     "id": "w4-soc-1221",
@@ -852,6 +862,21 @@
     "exam": "12/21 週",
     "pdf": null,
     "updated": "2026-12-21",
-    "weekly": "2026-12-21"
+    "weekly": "2026-12-21",
+    "archived": true
+  },
+  {
+    "id": "w8-civ-1228",
+    "title": "一張選票的四道防線",
+    "icon": "🗳️",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "公民",
+    "version": "翰林",
+    "range": "6-3 如何落實公平投票？（選舉四大原則）",
+    "exam": "12/28 週",
+    "pdf": null,
+    "updated": "2026-12-25",
+    "weekly": "2026-12-28"
   }
 ]
