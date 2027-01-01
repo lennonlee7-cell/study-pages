@@ -877,7 +877,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w4-chi-1228",
@@ -891,7 +892,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w4-math-1228",
@@ -905,7 +907,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w4-sci-1228",
@@ -919,7 +922,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w4-soc-1228",
@@ -933,7 +937,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w8-chi-1228",
@@ -947,7 +952,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w8-eng-1228",
@@ -961,7 +967,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w8-geo-1228",
@@ -975,7 +982,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w8-hist-1228",
@@ -989,7 +997,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w8-math-1228",
@@ -1003,7 +1012,8 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
   },
   {
     "id": "w8-sci-1228",
@@ -1017,6 +1027,49 @@
     "exam": "12/28 週",
     "pdf": null,
     "updated": "2026-12-25",
-    "weekly": "2026-12-28"
+    "weekly": "2026-12-28",
+    "archived": true
+  },
+  {
+    "id": "w8-math-0104",
+    "title": "一路加到 100% 的祕密",
+    "icon": "📈",
+    "kid": "大女兒",
+    "grade": "國二",
+    "subject": "數學",
+    "version": "翰林",
+    "range": "第5章 統計資料處理（累積次數、相對次數、累積相對次數分配表與折線圖）",
+    "exam": "1/4 週",
+    "pdf": null,
+    "updated": "2027-01-01",
+    "weekly": "2027-01-04"
+  },
+  {
+    "id": "w4-sci-0104",
+    "title": "聲音和光的小幫手",
+    "icon": "🔦",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "自然",
+    "version": "翰林",
+    "range": "第四單元 聲光世界真有趣：3 聲音和光的應用",
+    "exam": "1/4 週",
+    "pdf": null,
+    "updated": "2027-01-01",
+    "weekly": "2027-01-04"
+  },
+  {
+    "id": "w4-soc-0104",
+    "title": "節日偵探出任務",
+    "icon": "🌍",
+    "kid": "小女兒",
+    "grade": "小四",
+    "subject": "社會",
+    "version": "康軒",
+    "range": "第四單元：第3課 現代的節日（活動四 現代國際日總動員）、第三、四單元複習",
+    "exam": "1/4 週",
+    "pdf": null,
+    "updated": "2027-01-01",
+    "weekly": "2027-01-04"
   }
 ]
